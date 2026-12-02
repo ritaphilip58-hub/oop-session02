@@ -1,0 +1,15 @@
+/Users/adhamguindy/Projects/oop session 2/oop session 2/obj/Debug/net7.0/oop session 2.csproj.AssemblyReference.cache
+/Users/adhamguindy/Projects/oop session 2/oop session 2/obj/Debug/net7.0/oop session 2.GeneratedMSBuildEditorConfig.editorconfig
+/Users/adhamguindy/Projects/oop session 2/oop session 2/obj/Debug/net7.0/oop session 2.AssemblyInfoInputs.cache
+/Users/adhamguindy/Projects/oop session 2/oop session 2/obj/Debug/net7.0/oop session 2.AssemblyInfo.cs
+/Users/adhamguindy/Projects/oop session 2/oop session 2/obj/Debug/net7.0/oop session 2.csproj.CoreCompileInputs.cache
+/Users/adhamguindy/Projects/oop session 2/oop session 2/bin/Debug/net7.0/oop session 2
+/Users/adhamguindy/Projects/oop session 2/oop session 2/bin/Debug/net7.0/oop session 2.deps.json
+/Users/adhamguindy/Projects/oop session 2/oop session 2/bin/Debug/net7.0/oop session 2.runtimeconfig.json
+/Users/adhamguindy/Projects/oop session 2/oop session 2/bin/Debug/net7.0/oop session 2.dll
+/Users/adhamguindy/Projects/oop session 2/oop session 2/bin/Debug/net7.0/oop session 2.pdb
+/Users/adhamguindy/Projects/oop session 2/oop session 2/obj/Debug/net7.0/oop session 2.dll
+/Users/adhamguindy/Projects/oop session 2/oop session 2/obj/Debug/net7.0/refint/oop session 2.dll
+/Users/adhamguindy/Projects/oop session 2/oop session 2/obj/Debug/net7.0/oop session 2.pdb
+/Users/adhamguindy/Projects/oop session 2/oop session 2/obj/Debug/net7.0/oop session 2.genruntimeconfig.cache
+/Users/adhamguindy/Projects/oop session 2/oop session 2/obj/Debug/net7.0/ref/oop session 2.dll
